@@ -5,7 +5,6 @@ import Map from "ol/Map";
 import View from "ol/View";
 import TileLayer from "ol/layer/Tile";
 import OSM from "ol/source/OSM";
-// @ts-expect-error - ol/ol.css has no type declarations
 import "ol/ol.css";
 import { XYZ } from "ol/source";
 
